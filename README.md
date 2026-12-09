@@ -9,6 +9,7 @@
 | 인원 | 5명 · Stage 2 담당 (`Stage2.hpp`, `Stage2.cpp`) |
 | 사용 기술 | C++17, SFML 3.1.0, Visual Studio |
 | 협업 | 팀원마다 `StageX.hpp/.cpp` 한 쌍을 맡고, 공통 담당이 `StageManager`에 연결 |
+| 시연 영상 | [youtu.be/WJXyKCaMrbs](https://youtu.be/WJXyKCaMrbs) (Stage 2는 0:05 ~ 0:10) |
 
 ![Stage 2 플레이](docs/images/stage2.gif)
 
